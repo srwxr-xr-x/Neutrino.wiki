@@ -1,4 +1,4 @@
-The page listing every Item from Minecraft Dungeons in Neutrino!
+This page lists every Item from Minecraft Dungeons that's in Neutrino!
 
 - [Enchanter's Tome](https://github.com/FrostWizard4/Neutrino/wiki/Enchanters-Tome)
 - [Harvester](https://github.com/FrostWizard4/Neutrino/wiki/Harvester)
