@@ -2,20 +2,21 @@ The Half Full Bookshelf is just what it sounds, A bookshelf that's missing some 
 
 <details>
 <summary>History</summary>
-<br>
-[Version 0.0.1](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.0.1) 
 
-: Implemented
+[Version 0.0.1](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.0.1): Implemented
+
+[Version 0.0.2](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.0.2): Renamed
+
 </details>
 
 <details>
 <summary>Whereabouts</summary>
-<br>
 Only Craftable at the time of writing.
 </details>
 
 <details>
 <summary>Contributors</summary>
-<br>
-Frostwizard4: Created
+
+[Frostwizard4](https://github.com/FrostWizard4): Created
+
 </details>
