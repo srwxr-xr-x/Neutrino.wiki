@@ -9,7 +9,8 @@ The Sand Slab is a slab made of sand! (No gravity)
 
 <details>
 <summary>Whereabouts</summary>
-Only Craftable at the time of writing.
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Sand%20Slab.png)
 </details>
 
 <details>
