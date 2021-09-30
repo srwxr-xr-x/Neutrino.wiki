@@ -10,7 +10,8 @@
 
 <details>
 <summary>Whereabouts</summary>
-Craftable (ADD RECIPE IMAGE!!)
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Empty%20Staff.png)
 </details>
 
 <details>
