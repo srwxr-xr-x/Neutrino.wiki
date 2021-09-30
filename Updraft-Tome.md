@@ -1,5 +1,5 @@
 
-“An ancient book filled with illegible glyphs, you feel a strange breeze as you flip the pages.„
+“You feel a strange breeze as you flip the pages.„
 
 <details>
 <summary>History</summary>
