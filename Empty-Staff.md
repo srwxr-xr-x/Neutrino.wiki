@@ -10,7 +10,7 @@
 
 <details>
 <summary>Whereabouts</summary>
-Craftable
+Craftable (ADD RECIPE IMAGE!!)
 </details>
 
 <details>
