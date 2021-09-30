@@ -11,7 +11,8 @@ The Half Full Bookshelf is just what it sounds, A bookshelf that's missing some 
 
 <details>
 <summary>Whereabouts</summary>
-Only Craftable at the time of writing.
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Half%20Full%20Bookshelf.png)
 </details>
 
 <details>
