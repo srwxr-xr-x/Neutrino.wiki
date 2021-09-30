@@ -1,5 +1,5 @@
 
-“The Harvester siphons the souls of the dead, before releasing them into a cluster hex of power.„
+“Eat at your own risk!„
 
 <details>
 <summary>History</summary>
