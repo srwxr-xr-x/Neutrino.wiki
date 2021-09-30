@@ -11,6 +11,7 @@
 <details>
 <summary>Whereabouts</summary>
 Enchanted Variant in Woodland Mansion's
+
 ![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Diamond%20Apple.png)
 </details>
 
