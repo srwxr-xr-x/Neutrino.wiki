@@ -5,4 +5,5 @@ This page lists every Item from Minecraft Dungeons that's in Neutrino!
 - [Death Cap Mushroom](https://github.com/FrostWizard4/Neutrino/wiki/Death-Cap-Mushroom)
 - [Lightning Rod](https://github.com/FrostWizard4/Neutrino/wiki/Lightning-Rod)
 - [Updraft Tome](https://github.com/FrostWizard4/Neutrino/wiki/Updraft-Tome)
+- [Soul Healer](https://github.com/FrostWizard4/Neutrino/wiki/Soul-Healer)
 
