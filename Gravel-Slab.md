@@ -9,7 +9,8 @@ The Gravel Slab is a slab made of Gravel! (No gravity)
 
 <details>
 <summary>Whereabouts</summary>
-Only Craftable at the time of writing.
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Gravel%20Slab.png)
 </details>
 
 <details>
