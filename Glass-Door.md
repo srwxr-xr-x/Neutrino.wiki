@@ -11,7 +11,8 @@ The glass door is just a door made of glass!
 
 <details>
 <summary>Whereabouts</summary>
-Only Craftable at the time of writing.
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/Glass%20Door.png)
 </details>
 
 <details>
