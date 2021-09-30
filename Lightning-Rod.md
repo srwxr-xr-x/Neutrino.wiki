@@ -1,5 +1,5 @@
 
-“Crafted by Illager Geomancers, this item is enchanted with the power of a storming sky.„
+“_You hear a low buzzing..._„
 
 <details>
 <summary>History</summary>
