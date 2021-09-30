@@ -1,5 +1,5 @@
 
-“Crafted by Illager Geomancers, this item is enchanted with the power of a storming sky.„
+“An ancient book filled with illegible glyphs, you feel a strange breeze as you flip the pages.„
 
 <details>
 <summary>History</summary>
