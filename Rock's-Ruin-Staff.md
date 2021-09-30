@@ -10,7 +10,8 @@
 
 <details>
 <summary>Whereabouts</summary>
-Craftable (ADD IMAGE TO CRAFT HERE!!)
+
+![](https://raw.githubusercontent.com/FrostWizard4/Neutrino/1.17.1/Wiki-Images/rock's%20ruin.png)
 </details>
 
 <details>
