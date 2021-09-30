@@ -10,7 +10,7 @@
 
 <details>
 <summary>Whereabouts</summary>
-Craftable (ADD IMAGE TO CRAFT HERE!!)
+Only Obtainable in creative as of writing due to broken code, will fix in Version 0.2.9!
 </details>
 
 <details>
