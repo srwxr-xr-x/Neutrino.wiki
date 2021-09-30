@@ -1,5 +1,5 @@
 
-“The Harvester siphons the souls of the dead, before releasing them into a cluster hex of power.„
+“The Harvester siphons the souls of the dead.„
 
 <details>
 <summary>History</summary>
