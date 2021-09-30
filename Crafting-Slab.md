@@ -11,7 +11,8 @@ The Crafting Slab is a slab variant of the Crafting Table!
 
 <details>
 <summary>Whereabouts</summary>
-Only Craftable at the time of writing.
+
+![](https://github.com/FrostWizard4/Neutrino/blob/1.17.1/Wiki-Images/Crafting%20Slab.png)
 </details>
 
 <details>
