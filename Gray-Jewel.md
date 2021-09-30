@@ -1,5 +1,5 @@
 
-“_It trembles with the power of the earth..._„
+“_Not very pretty..._„
 
 <details>
 <summary>History</summary>
