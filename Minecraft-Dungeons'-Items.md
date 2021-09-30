@@ -4,3 +4,5 @@ This page lists every Item from Minecraft Dungeons that's in Neutrino!
 - [Harvester](https://github.com/FrostWizard4/Neutrino/wiki/Harvester)
 - [Death Cap Mushroom](https://github.com/FrostWizard4/Neutrino/wiki/Death-Cap-Mushroom)
 - [Lightning Rod](https://github.com/FrostWizard4/Neutrino/wiki/Lightning-Rod)
+- [Updraft Tome](https://github.com/FrostWizard4/Neutrino/wiki/Updraft-Tome)
+
