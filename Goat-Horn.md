@@ -1,5 +1,5 @@
 
-“_The soul bundle is an item of **immense** power._„
+“_Strike fear into the hearts of your enemies..._„
 
 <details>
 <summary>History</summary>
