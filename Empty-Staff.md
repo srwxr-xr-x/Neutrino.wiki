@@ -2,6 +2,11 @@
 “_Not very useful on it's own..._„
 
 <details>
+<summary>Usages</summary>
+
+Used to create staffs by combining jewels
+</details>
+<details>
 <summary>History</summary>
 
 [Version 0.2.6](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.2.3): Implemented
