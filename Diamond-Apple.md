@@ -1,6 +1,10 @@
 
 “_Looks tasty..._„
+<details>
+<summary>History</summary>
 
+A godly-er Golden Apple.
+</details>
 <details>
 <summary>History</summary>
 
