@@ -1,6 +1,10 @@
 
 “_Eat at your own risk!_„
+<details>
+<summary>Usages</summary>
 
+Applies buffs to the player.
+</details>
 <details>
 <summary>History</summary>
 
