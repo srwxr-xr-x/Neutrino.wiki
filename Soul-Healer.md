@@ -1,6 +1,10 @@
 
 “_The soul healer amulet is cold to the touch._„
+<details>
+<summary>Usages</summary>
 
+Heals the player
+</details>
 <details>
 <summary>History</summary>
 
