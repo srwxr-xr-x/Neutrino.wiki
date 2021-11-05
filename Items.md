@@ -9,4 +9,5 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Vampiric Staff](https://github.com/FrostWizard4/Neutrino/wiki/Vampiric-Staff)
 - [Diamond Apple](https://github.com/FrostWizard4/Neutrino/wiki/Diamond-Apple)
 - [Diamond Carrot](https://github.com/FrostWizard4/Neutrino/wiki/Diamond-Carrot)
+- [Alpaca Fur](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Fur)
 - [Alpaca Fur Sweater](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Fur-Sweater)
