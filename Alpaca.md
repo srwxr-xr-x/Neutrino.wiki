@@ -4,7 +4,7 @@
 <details>
 <summary>Behaviour</summary>
 
-Attacks players by rising up from the ground and biting them!
+A peaceful Llama
 </details>
 
 <details>
