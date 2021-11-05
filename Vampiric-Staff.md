@@ -1,6 +1,10 @@
 
 “_You feel power surging through your hands..._„
+<details>
+<summary>Usages</summary>
 
+Basically a Life Steal weapon that turns entity's into Husks on death from it.
+</details>
 <details>
 <summary>History</summary>
 
