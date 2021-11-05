@@ -1,6 +1,10 @@
 
 “_You feel a strange breeze as you flip the pages._„
+<details>
+<summary>Usages</summary>
 
+Lifts all entity's around you into the air.
+</details>
 <details>
 <summary>History</summary>
 
