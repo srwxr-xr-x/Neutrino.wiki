@@ -18,3 +18,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Withering Heart Fragment](https://github.com/FrostWizard4/Neutrino/wiki/Withering-Heart-Fragment)
 - [Withering Heart](https://github.com/FrostWizard4/Neutrino/wiki/Withering-Heart)
 - [Withering Potion](https://github.com/FrostWizard4/Neutrino/wiki/Withering-Potion)
+- [Datura Essence](https://github.com/FrostWizard4/Neutrino/wiki/Datura-Essence)
