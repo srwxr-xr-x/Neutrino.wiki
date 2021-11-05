@@ -3,7 +3,7 @@
 <details>
 <summary>Usages</summary>
 
-Used to make withering potions!
+Used to apply withering to entitys!
 </details>
 <details>
 <summary>History</summary>
