@@ -14,3 +14,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Broken Clock](https://github.com/FrostWizard4/Neutrino/wiki/Broken-Clock)
 - [Broken Compass](https://github.com/FrostWizard4/Neutrino/wiki/Broken-Compass)
 - [Wishbone](https://github.com/FrostWizard4/Neutrino/wiki/Wishbone)
+- [Duck Feather](https://github.com/FrostWizard4/Neutrino/wiki/Duck-Feather)
