@@ -8,5 +8,5 @@ This page lists every Block in Neutrino!
 - [Dirt Slab](https://github.com/FrostWizard4/Neutrino/wiki/Dirt-Slab)
 - [Crafting Slab](https://github.com/FrostWizard4/Neutrino/wiki/Crafting-Slab)
 - [Terracotta Pot](https://github.com/FrostWizard4/Neutrino/wiki/Terracotta-Pot)
-
+- [Chipmunk Collectible](https://github.com/FrostWizard4/Neutrino/wiki/Chipmunk-Collectible)
 
