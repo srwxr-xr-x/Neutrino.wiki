@@ -8,3 +8,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Gray Jewel](https://github.com/FrostWizard4/Neutrino/wiki/Gray-Jewel)
 - [Vampiric Staff](https://github.com/FrostWizard4/Neutrino/wiki/Vampiric-Staff)
 - [Diamond Apple](https://github.com/FrostWizard4/Neutrino/wiki/Diamond-Apple)
+- [Diamond Carrot](https://github.com/FrostWizard4/Neutrino/wiki/Diamond-Carrot)
