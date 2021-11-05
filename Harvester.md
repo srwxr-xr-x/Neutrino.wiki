@@ -1,6 +1,10 @@
 
 “_The Harvester siphons the souls of the dead._„
+<details>
+<summary>History</summary>
 
+Stores souls, before releasing them in an explosion, minimum power is 15.
+</details>
 <details>
 <summary>History</summary>
 
