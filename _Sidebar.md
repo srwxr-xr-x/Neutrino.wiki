@@ -1,3 +1,4 @@
 - [Minecraft Dungeons Items](https://github.com/FrostWizard4/Neutrino/wiki/Minecraft-Dungeons'-Items)
 - [Blocks](https://github.com/FrostWizard4/Neutrino/wiki/Blocks)
 - [Items](https://github.com/FrostWizard4/Neutrino/wiki/Items)
+- [Entities](https://github.com/FrostWizard4/Neutrino/wiki/Entities)
