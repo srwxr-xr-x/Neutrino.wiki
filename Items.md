@@ -12,3 +12,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Alpaca Fur](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Fur)
 - [Alpaca Fur Sweater](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Fur-Sweater)
 - [Broken Clock](https://github.com/FrostWizard4/Neutrino/wiki/Broken-Clock)
+- [Broken Compass](https://github.com/FrostWizard4/Neutrino/wiki/Broken-Compass)
