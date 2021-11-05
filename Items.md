@@ -16,3 +16,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Wishbone](https://github.com/FrostWizard4/Neutrino/wiki/Wishbone)
 - [Duck Feather](https://github.com/FrostWizard4/Neutrino/wiki/Duck-Feather)
 - [Withering Heart Fragment](https://github.com/FrostWizard4/Neutrino/wiki/Withering-Heart-Fragment)
+- [Withering Heart](https://github.com/FrostWizard4/Neutrino/wiki/Withering-Heart)
