@@ -2,7 +2,11 @@
 
 “	
 _Meant only to be wielded by Enchanters._	„
+<details>
+<summary>Usages</summary>
 
+Applies Buffs t all the players around you.
+</details>
 <details>
 <summary>History</summary>
 
