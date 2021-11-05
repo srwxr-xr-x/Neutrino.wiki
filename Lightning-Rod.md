@@ -1,6 +1,10 @@
 
 “_You hear a low buzzing..._„
+<details>
+<summary>Usages</summary>
 
+Summons lightning to all entitys around you
+</details>
 <details>
 <summary>History</summary>
 
