@@ -8,7 +8,7 @@ Used to make Datura Essence and Antivenom
 <details>
 <summary>History</summary>
 
-[Version 0.5.9](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.5.9): Texture Changed and Applied to all items
+[Version 0.5.9](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.5.9): Implemented
 
 </details>
 
