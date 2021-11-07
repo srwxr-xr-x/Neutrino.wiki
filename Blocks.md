@@ -9,4 +9,4 @@ This page lists every Block in Neutrino!
 - [Crafting Slab](https://github.com/FrostWizard4/Neutrino/wiki/Crafting-Slab)
 - [Terracotta Pot](https://github.com/FrostWizard4/Neutrino/wiki/Terracotta-Pot)
 - [Alpaca Collectible](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Collectible)
-
+- [Bonsai Tree](https://github.com/FrostWizard4/Neutrino/wiki/Bonsai-Tree)
