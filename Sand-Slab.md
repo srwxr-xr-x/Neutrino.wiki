@@ -3,7 +3,7 @@ The Sand Slab is a slab made of sand!
 <details>
 <summary>History</summary>
 
-[Version 0.0.3](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.0.3): Implemented
+[Version 0.0.3](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.0.3): Implemented    
 [Version 0.5.9](https://github.com/FrostWizard4/Neutrino/releases/tag/v0.5.9): Gravity added. (FINALLY)
 
 </details>
