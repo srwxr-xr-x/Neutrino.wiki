@@ -1,4 +1,4 @@
-The Gravel Slab is a slab made of Gravel! (No gravity)
+The Gravel Slab is a slab made of Gravel!
 
 <details>
 <summary>History</summary>
