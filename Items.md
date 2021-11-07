@@ -21,3 +21,4 @@ This page lists all the Items that are not from Minecraft dungeons in Neutrino!
 - [Datura Essence](https://github.com/FrostWizard4/Neutrino/wiki/Datura-Essence)
 - [Snake Fangs](https://github.com/FrostWizard4/Neutrino/wiki/Snake-Fangs)
 - [Antivenom](https://github.com/FrostWizard4/Neutrino/wiki/Antivenom)
+- [Empty Dropper Bottle](https://github.com/FrostWizard4/Neutrino/wiki/Empty-Dropper-Bottle)
