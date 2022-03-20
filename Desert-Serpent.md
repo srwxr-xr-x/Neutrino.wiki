@@ -22,7 +22,7 @@ Found in Deserts
 
 <details>
 <summary>Loot</summary>
-None... yet!
+Snake Fang
 </details>
 
 <details>
