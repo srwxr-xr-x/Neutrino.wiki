@@ -10,3 +10,4 @@ This page lists every Block in Neutrino!
 - [Terracotta Pot](https://github.com/FrostWizard4/Neutrino/wiki/Terracotta-Pot)
 - [Alpaca Collectible](https://github.com/FrostWizard4/Neutrino/wiki/Alpaca-Collectible)
 - [Bonsai Tree](https://github.com/FrostWizard4/Neutrino/wiki/Bonsai-Tree)
+- [Alarm Clock](https://github.com/FrostWizard4/Neutrino/wiki/Alarm-Clock)
